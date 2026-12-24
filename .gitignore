@@ -35,3 +35,4 @@ blob-report/
 *.pem
 *.log
 .vercel
+config.bat
